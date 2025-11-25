@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/11/24 08:36:20.000.073,=C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/24 09:16:57.000.294,=C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/24 09:45:17.000.959,C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Sistemadebanco.dfm</Transaction>
+    <Transaction>2025/11/24 09:45:17.000.959,C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Sistemadebanco.pas</Transaction>
+    <Transaction>2025/11/24 09:45:54.000.964,C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Projetosistemadebanco.dproj</Transaction>
+    <Transaction>2025/11/24 11:38:20.000.226,=C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/24 11:39:05.000.116,C:\Users\luyas\Documents\Embarcadero\Studio\Projects\UContaBancaria.pas=C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/24 12:44:58.000.508,C:\Users\luyas\Documents\Embarcadero\Studio\Projects\UPrincipal.pas=C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Sistemadebanco.pas</Transaction>
+    <Transaction>2025/11/24 12:44:58.000.508,C:\Users\luyas\Documents\Embarcadero\Studio\Projects\UPrincipal.dfm=C:\Users\luyas\Documents\Embarcadero\Studio\Projects\Sistemadebanco.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
